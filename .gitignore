@@ -1,0 +1,13 @@
+/Library/
+/Temp/
+/Logs/
+/Obj/
+/Build*/
+/UserSettings/
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.user
+*.unitypackage
+*.log
